@@ -1,0 +1,36 @@
+Test_ID,Query,Generated_Answer,Ground_Truth,Citations,BLEU,ROUGE-L,Human_Score,Reviewer_Comments
+1,What is the first step before growing a crop?,"Based on the provided context, the first step before growing a crop is the **preparation of soil**.",The first step before growing a crop is preparation of the soil.,Crop Production and Management - PDF page 15; Microorganisms : Friend and Foe - PDF page 28; Microorganisms : Friend and Foe - PDF page 29,0.3708163623065084,0.7586206896551724,,
+2,What is the role of microorganisms in making curd?,"Based on the provided context, microorganisms play a key role in making curd in the following ways:
+
+* Curd contains several microorganisms, specifically the bacterium ***Lactobacillus***, which promotes the formation of curd. 
+* This bacterium multiplies in milk and converts it into curd.",Microorganisms such as Lactobacillus convert milk into curd by increasing its acidity.,Synthetic Fibres and Plastics - PDF page 32; Synthetic Fibres and Plastics - PDF page 38; Crop Production and Management - PDF page 11,0.0056414392419841305,0.18867924528301888,,
+3,Which part of the cell contains organelles?,"Based on the provided context, the **cytoplasm** is the part of the cell that contains organelles.",The nucleus contains chromosomes and the cell organelles are present in the cytoplasm.,Reproduction in Animals - PDF page 108; Reproduction in Animals - PDF page 110; Reproduction in Animals - PDF page 106,0.030934588294313718,0.27586206896551724,,
+4,Where are chromosomes found in a cell?,"Based on the provided context, chromosomes are found in the **nucleus** of a cell.",Chromosomes are found in the nucleus of a cell.,Reproduction in Animals - PDF page 108; Force and Pressure - PDF page 132; Reproduction in Animals - PDF page 110,0.25712008025141314,0.782608695652174,,
+5,Define adolescence.,"Based on the provided context, **adolescence** is defined as the period of life when the body undergoes changes leading to reproductive maturity. This period typically begins around the age of 11 and lasts up to 18 or 19 years of age.",Adolescence is the period of life when the body undergoes changes leading to reproductive maturity.,Force and Pressure - PDF page 138; Reaching the Age of Adolescence - PDF page 126; Force and Pressure - PDF page 136,0.2952925422521023,0.5357142857142857,,
+6,What is friction?,"Based on the provided text, friction (or the force of friction) is a force that opposes the motion of an object, or opposes the relative motion between the surfaces of objects in contact.",Friction is a force that opposes the relative motion between two surfaces in contact.,Sound - PDF page 159; Sound - PDF page 164; Sound - PDF page 163,0.2490784951946792,0.5531914893617021,,
+7,How is sound produced?,"Based on the provided context, sound is produced by **vibrating objects**. 
+
+In humans specifically, sound is produced by the **voice box (or larynx)**, which is located at the upper end of the windpipe. Inside the voice box, two vocal cords are stretched across to leave a narrow slit between them. When the lungs force air through this slit, the vocal cords vibrate, producing sound.",Sound is produced by vibrating objects.,Chemical Effects of Electric Current - PDF page 181; Sound - PDF page 170; Chemical Effects of Electric Current - PDF page 173,0.014084041646526073,0.17142857142857143,,
+8,State the laws of reflection.,"Based on the provided context, the laws of reflection are:
+
+1. **The angle of incidence is always equal to the angle of reflection** (specifically identified as ""one of the laws of reflection"" in Source 2).
+2. **The incident ray, the reflected ray, and the normal at the point of incidence all lie in the same plane** (as indicated in Source 1, Question 5).","The laws of reflection state that the angle of incidence is equal to the angle of reflection, and the incident ray, reflected ray and normal at the point of incidence lie in the same plane.",Stars and the Solar System - PDF page 225; Light - PDF page 213; Stars and the Solar System - PDF page 215,0.23645276588543707,0.653061224489796,,
+9,What is an earthquake?,"Based on the provided text, an earthquake is a sudden shaking or trembling of the earth that lasts for a very short time. 
+
+It is caused by a disturbance deep inside the earth, most commonly due to the movement of the earth's plates (such as when plates collide or brush past one another). Earthquakes can also be caused by:
+* Volcanic eruptions
+* Meteor strikes on the earth
+* Underground nuclear explosions",An earthquake is a sudden shaking or trembling of the earth which lasts for a very short time.,Light - PDF page 204; Light - PDF page 207; Light - PDF page 206,0.18164473827482586,0.38636363636363635,,
+10,What are the causes of air pollution?,"Based on the provided sources, the causes of air pollution (sources of air pollutants) include both natural sources and human activities:
+
+**Natural Sources:**
+*   Smoke and dust arising from forest fires.
+*   Volcanic eruptions.
+
+**Human Activities and Industrial Sources:**
+*   **Factories and Industries:** Industries such as rubber processing, automobile manufacturing, chemicals, steel making, and mining release harmful pollutants and tiny suspended particles.
+*   **Petroleum Refineries:** Refineries (such as the Mathura oil refinery) are major sources of gaseous pollutants like sulphur dioxide and nitrogen dioxide, as well as soot particles.
+*   **Power Plants:** Combustion of fuels like coal in power plants produces sulphur dioxide and releases tiny ash particles into the atmosphere.
+*   **Automobiles/Vehicles:** Vehicles burning diesel and petrol produce high levels of pollutants, including carbon monoxide (from incomplete burning of fuel), carbon dioxide, nitrogen oxides, smoke, and tiny suspended particles.
+*   **Burning of Biomass:** The burning of firewood and dung cakes.
+*   **Use of Chlorofluorocarbons (CFCs):** The use of CFCs in refrigerators, air conditioners, and aerosol sprays damages the ozone layer.","Air pollution can be caused by harmful gases, smoke, dust and other pollutants released into the atmosphere.",Pollution of Air and Water - PDF page 254; Pollution of Air and Water - PDF page 253; Pollution of Air and Water - PDF page 257,0.006833730879267924,0.11049723756906077,,
